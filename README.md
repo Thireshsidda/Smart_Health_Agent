@@ -3,7 +3,6 @@
 A comprehensive application that uses multi agent workflow to get real-time health metrics, weather, and Retrieval Augmented Generation (RAG) that can process multimodal documents to provide personalized health recommendations, powered by Gemma 3 on Ollama and LangGraph.
 
 
-
 ## Overview
 
 This repository demonstrates a complete workflow for health data analysis and personalized recommendations:
@@ -34,6 +33,24 @@ The Smart Health Agent operates through a team of specialized AI agents working 
 4. **Personalized Recommendation Agent**: Combines all insights to create a tailored health plan
 
 All agents communicate through a LangGraph orchestration system running on Cloud Run.
+
+
+## Using the Application
+
+1. In the UI:
+   - Select data source (Synthetic Data or Google Fit (Deprecated))
+   - Enter your city name for weather data
+   - Provide a folder path containing medical PDF documents
+   - Click "Activate Agent System" 
+   - Interact with the Smart Health Agent Chat to ask health-related questions
+
+2. The application will:
+   - Process your health data
+   - Analyze weather conditions
+   - Index your health documents for RAG
+   - Generate personalized health recommendations
+   - Allow follow-up questions via chat
+
 
 ## Requirements
 
