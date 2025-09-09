@@ -58,3 +58,20 @@ All agents communicate through a LangGraph orchestration system running on Cloud
 - Ollama installed and running (see [Ollama Setup](#ollama-setup) section)
 - Google Fit API access (optional, see [Google Fitness API Setup](#google-fitness-api-setup))
 - Required Python packages (see requirements.txt)
+
+## Model Details
+
+The application uses:
+- **Ollama**: For LLM capabilities and text generation
+- **LangGraph**: For agent orchestration and workflow management
+- **Sentence Transformers**: For document embeddings
+- **FAISS**: For vector database storage
+
+## Required APIs and Dependencies
+
+- Ollama (for LLM capabilities)
+- Open-Meteo (for weather data)
+- Google Fit API (optional, for health data)
+- PyMuPDF (for PDF processing)
+- FAISS (for vector database)
+- LangGraph (for agent orchestration)
